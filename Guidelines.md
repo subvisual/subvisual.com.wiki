@@ -209,7 +209,7 @@ src/
     \- use_hook_2.ts
 ```
 
-## Always use the name of the component for CSS module files
+### Always use the name of the component for CSS module files
 
 When processing CSS module files the name of the file will be used
 to name the module. If a CSS module file is named `index.module.css`
